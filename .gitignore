@@ -1,0 +1,38 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter & IPython
+.ipynb_checkpoints/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Serialized model artifacts & large binaries
+models/*.pkl
+models/*.joblib
+*.pkl
+*.joblib
+
+# Raw, interim, and generated data splits
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/splits/*.csv
+
+# Local notebook export directories
+ket_qua_EDA_Event/
+
+# Local archive of superseded/temporary files
+_archive/
