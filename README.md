@@ -1,4 +1,4 @@
-# F&B Business Survival Analysis & Closure Risk Prediction
+# yelp-fb-closure-risk-prediction
 
 End-to-end data engineering, exploratory analytics, non-parametric hypothesis testing, and machine learning benchmarking project analyzing **61,907 F&B establishments** from the [Yelp Open Dataset](https://www.kaggle.com/datasets/yelp-dataset/yelp-dataset) to identify survival drivers and predict business closure risk.
 
